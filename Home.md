@@ -1,0 +1,20 @@
+![]()
+
+# Mis cursos
+
+* **2017/Ene/10**: "Curso sobre FreeCAD". CTIF-Madrid ([Más información]())
+
+# Cursos anteriores
+
+TODO
+
+# Autor
+
+[Juan González Gómez](https://github.com/Obijuan) (Obijuan)
+
+# Licencia
+
+![](https://github.com/Obijuan/myslides/raw/master/wiki/attribution-share-alike-creative-commons-license.png)  
+[Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+
