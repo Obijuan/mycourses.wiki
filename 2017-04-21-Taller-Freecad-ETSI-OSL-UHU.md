@@ -4,8 +4,11 @@
 
 ## Introducción
 
-1) Introducción
-* Libre
+* [FreeCAD](https://www.freecadweb.org) es un programa de diseño 3D **Libre** y multiplataforma
+* La versión que usaremos en este taller es la última estable: **0.16-6707**
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-01.png)
+
 * github
 * Navegacion modelos complejos
 * Impresora
