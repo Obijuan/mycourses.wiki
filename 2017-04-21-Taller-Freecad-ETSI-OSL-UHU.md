@@ -2,3 +2,17 @@ TODO
 
 ## Borrador
 
+1) Intro
+* Libre
+* github
+* Navegacion modelos complejos
+* Impresora
+* Robot
+* escenario con icezum alhambra
+* Biblioteca Freecad
+2) Biblioteca freecad: botella y euro
+3) Geometría descriptiva. Piezas Mecano. Anillo. Castillo. Pacman
+4) Bocetos: Gancho. Soporte movil
+5) Piezas parametricas
+6) python?
+
