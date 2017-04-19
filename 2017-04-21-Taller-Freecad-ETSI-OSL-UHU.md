@@ -12,8 +12,12 @@
 * [FreeCAD en el github](https://github.com/FreeCAD)
 Las fuentes de FreeCAD están el repositorio en Github. Echemos un vistazo, a ver qué se cuece
 
-* Navegacion modelos complejos
-* Impresora
+## Navegación básica
+* Vamos a ver el modelo 3D de la impresora 3D Prusa Hephestos. Abrimos el fichero xxx, que contiene su ensamblaje
+
+Foto
+
+
 * Robot
 * escenario con icezum alhambra
 * Biblioteca Freecad
