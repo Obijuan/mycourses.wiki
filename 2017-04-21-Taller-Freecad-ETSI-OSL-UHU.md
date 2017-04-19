@@ -13,9 +13,9 @@
 
 Las fuentes de FreeCAD están el repositorio en Github. Echemos un vistazo, a ver qué se cuece
 
-## Navegación básica
+### Navegación básica
 
-### Ejemplo 1: Prusa i3
+#### Ejemplo 1: Prusa i3
 
 Vamos a ver el **modelo 3D** de la impresora 3D **Prusa i3**. Abrimos el fichero [01-prusa-hephestos-assembly.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/01-prusa-hephestos-assembly.fcstd), que contiene su ensamblaje
 
@@ -26,7 +26,7 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * [Pieza de la impresora Prusa Hephestos en Github](https://github.com/bq/prusa-i3-hephestos)
 * [Vitaminas y electrónica: En la biblioteca de piezas de FreeCAD](https://github.com/FreeCAD/FreeCAD-library)
 
-### Notas
+#### Notas
 * Enseñar a cambiar el estilo de la navegación
 * Configurar para navegación Blender
 * Zoom in/out: Con rueda del ratón
@@ -45,22 +45,48 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * Ocultar/ver piezas (espacio)
 * Arbol de piezas
 
-### Ejemplo 2: Cúpula geodésica (domo)
+#### Ejemplo 2: Cúpula geodésica (domo)
 
 TODO
 
-### Ejercicio: Configurar la pantalla de FreeCAD para mostrar 3 vistas: plata (superior), alzado (frontal) y axonométrica
+#### Ejercicio: Configurar la pantalla de FreeCAD para mostrar 3 vistas: plata (superior), alzado (frontal) y axonométrica
 
 FOTO
 
-## Otros
+#### Otros escenarios para practicar
 
-* Robot
-* escenario con icezum alhambra
+* Icezum Alhambra
+* Icosaedro gigante
+* Pinza robótica
+* Zowi
+* Renacuajo
+
+### Piezas de referencia
+
 * Biblioteca Freecad
 2) Biblioteca freecad: botella y euro
-3) Geometría descriptiva. Piezas Mecano. Anillo. Castillo. Pacman
-4) Bocetos: Gancho. Soporte movil
-5) Piezas parametricas
-6) python?
+
+TODO
+
+## Geometría Descriptiva
+
+TODO
+
+ Piezas Mecano. Anillo. Castillo. Pacman
+
+
+## Diseño con croquis
+
+Gancho. Soporte movil
+
+## Piezas paramétricas
+
+## Python
+
+# Autor
+
+TODO
+
+# Licencia
+
 
