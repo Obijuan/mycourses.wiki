@@ -23,6 +23,12 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * [Pieza de la impresora Prusa Hephestos en Github](https://github.com/bq/prusa-i3-hephestos)
 * [Vitaminas y electrónica: En la biblioteca de piezas de FreeCAD](https://github.com/FreeCAD/FreeCAD-library)
 
+### Notas
+* Enseñar a cambiar el estilo de la navegación
+* Configurar para navegación Blender
+* Zoom in/out: Con rueda del ratón
+
+
 ## Otros
 
 * Robot
