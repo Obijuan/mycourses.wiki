@@ -34,6 +34,10 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * Vista ortográfica / perspectiva (teclas p, o)
 * Botón de vistas: axonometrica, frontal, lateral, superior
 * Botón de estilo
+* crear una vista nueva
+* Organizar las ventanas en mosaico
+* Acoplar/desacoplar ventanas (teclas d, u)
+
 
 ## Otros
 
