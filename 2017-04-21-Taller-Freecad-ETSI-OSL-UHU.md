@@ -23,6 +23,7 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * [Pieza de la impresora Prusa Hephestos en Github](https://github.com/bq/prusa-i3-hephestos)
 * [Vitaminas y electrónica: En la biblioteca de piezas de FreeCAD](https://github.com/FreeCAD/FreeCAD-library)
 
+## Otros
 
 * Robot
 * escenario con icezum alhambra
