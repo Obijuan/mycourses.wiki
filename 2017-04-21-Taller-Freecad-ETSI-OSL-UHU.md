@@ -29,6 +29,8 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * Zoom in/out: Con rueda del ratón
 * Rotación de la cámara: Apretar botón central + mover ratón
 * Desplazamiento de la cámara: Apretar botón central + mover ratón + shift
+* Ajustar el modelo 3D a la pantalla
+* Ajustar el modelo 3D seleccionado a la pantalla 
 
 ## Otros
 
