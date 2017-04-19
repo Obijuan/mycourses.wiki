@@ -27,7 +27,8 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * Enseñar a cambiar el estilo de la navegación
 * Configurar para navegación Blender
 * Zoom in/out: Con rueda del ratón
-
+* Rotación de la cámara: Apretar botón central + mover ratón
+* Desplazamiento de la cámara: Apretar botón central + mover ratón + shift
 
 ## Otros
 
