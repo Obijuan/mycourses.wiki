@@ -15,7 +15,7 @@ Las fuentes de FreeCAD están el repositorio en Github. Echemos un vistazo, a ve
 ## Navegación básica
 * Vamos a ver el modelo 3D de la impresora 3D Prusa Hephestos. Abrimos el fichero xxx, que contiene su ensamblaje
 
-Foto
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-02-Prusa.png)
 
 
 * Robot
