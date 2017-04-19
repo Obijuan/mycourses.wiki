@@ -10,7 +10,7 @@
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-01.png)
 
 * [FreeCAD en el github](https://github.com/FreeCAD)
-
+Las fuentes de FreeCAD están el repositorio en Github. Echemos un vistazo, a ver qué se cuece
 
 * Navegacion modelos complejos
 * Impresora
