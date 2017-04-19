@@ -9,7 +9,9 @@
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-01.png)
 
-* github
+* [FreeCAD en el github](https://github.com/FreeCAD)
+
+
 * Navegacion modelos complejos
 * Impresora
 * Robot
