@@ -2,6 +2,11 @@
 
 # Taller de Introducción a FreeCAD
 
+## Contenido
+
+1. Introducción
+TODO
+
 ## Introducción
 
 * [FreeCAD](https://www.freecadweb.org) es un programa de diseño 3D **Libre** y multiplataforma
