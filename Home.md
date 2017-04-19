@@ -2,6 +2,8 @@
 
 # Mis cursos
 
+* **2017/Abril/21**: "Taller de FreeCAD". ETSI. Oficina Software libre. Universidad de Huelva (UHU) ([Más información]())
+
 * **2017/Ene/10**: "Curso sobre FreeCAD". CTIF-Madrid ([Más información](https://github.com/Obijuan/mycourses/wiki/2017_01_10-Curso-FreeCAD.-CTIF-Norte-Madrid))
 
 # Cursos anteriores
