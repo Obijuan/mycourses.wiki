@@ -11,7 +11,7 @@
 
 * [FreeCAD en el github](https://github.com/FreeCAD)
 
-Las fuentes de FreeCAD están el repositorio en Github. Echemos un vistazo, a ver qué se cuece
+Las fuentes de FreeCAD están en el repositorio en Github. Echemos un vistazo, a ver qué se cuece
 
 ### Navegación básica
 
