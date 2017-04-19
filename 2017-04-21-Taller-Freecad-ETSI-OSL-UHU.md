@@ -1,8 +1,10 @@
 TODO
 
-## Borrador
+# Taller de Introducción a FreeCAD
 
-1) Intro
+## Introducción
+
+1) Introducción
 * Libre
 * github
 * Navegacion modelos complejos
