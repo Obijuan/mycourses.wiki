@@ -37,7 +37,8 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * crear una vista nueva
 * Organizar las ventanas en mosaico
 * Acoplar/desacoplar ventanas (teclas d, u)
-
+* Quitar y poner panel (vista combinada)
+* Desacoplar panel
 
 ## Otros
 
