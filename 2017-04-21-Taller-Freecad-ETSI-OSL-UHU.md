@@ -39,6 +39,8 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * Acoplar/desacoplar ventanas (teclas d, u)
 * Quitar y poner panel (vista combinada)
 * Desacoplar panel
+* Ocultar/ver piezas (espacio)
+* Arbol de piezas
 
 ## Otros
 
