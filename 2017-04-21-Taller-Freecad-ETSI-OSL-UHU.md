@@ -32,6 +32,7 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * Ajustar el modelo 3D a la pantalla
 * Ajustar el modelo 3D seleccionado a la pantalla 
 * Vista ortográfica / perspectiva (teclas p, o)
+* Botón de vistas: axonometrica, frontal, lateral, superior
 
 ## Otros
 
