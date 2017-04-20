@@ -5,8 +5,10 @@
 ## Contenido
 
 1. Introducción
-
-TODO
+2. Geometría constructiva
+3. Diseño mediante croquis
+4. Piezas parametricas
+5. Para saber más
 
 ## Introducción
 
