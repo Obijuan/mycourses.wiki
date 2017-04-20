@@ -97,6 +97,12 @@ Hay varias técnicas de modelado en 3D. Una muy sencilla es la **Geometría cons
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/02-geometria-constructiva/gc-tras-01.png)
 
+#### Nota Avanzada
+
+En realidad, para colocar los objetos se usan las herramientas disponibles en el **escenario Draft**, que nos permiten colocar objetos exactamente donde queremos: en el extremo de una línea, en su punto medio, en el centro de una circunferencia, etc.
+
+Sin embargo, para aprender a modelar con la técnica de geometría descriptiva empezaremos haciendo **traslaciones simples**
+
 
 TODO
  Piezas Mecano. Anillo. Castillo. Pacman
