@@ -107,6 +107,13 @@ Sin embargo, para aprender a modelar con la técnica de geometría descriptiva e
 
 ### Objeto primitivo "Hola mundo": un cubo
 
+* Activar el sistema de referencia origen (cruz de los ejes)
+* Colocar un cubo
+
+Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque tenemos los otros objetos de referencia para comparar
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/02-geometria-constructiva/gc-02-cubo.png)
+
 TODO
  Piezas Mecano. Anillo. Castillo. Pacman
 
