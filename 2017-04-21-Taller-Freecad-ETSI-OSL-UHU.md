@@ -82,13 +82,15 @@ En la carpeta de [Objetos genéricos](https://github.com/FreeCAD/FreeCAD-library
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-03-Bottle-can-euro.png)
 
+Estos objetos están a escala real, y nos servirán como referencia, para saber de un golpe de vista las dimensiones aproximadas de nuestros diseños
+
 ## Geometría Descriptiva
 
 Hay varias técnicas de modelado en 3D. Una muy sencilla es la **Geometría descriptiva**. Los **objetos primitivos**, como cubos, esferas, cilindros, etc se **combinan** entre sí aplicando las **operaciones booleanas**: uniones, diferencias e intersecciones. Primero se colocan los objetos primitivos (traslaciones, rotaciones) y luego se aplican estas operaciones
 
 ### Traslaciones
 
-TODO
+* Abrimos el fichero con los objetos de referencia: [bottle-can-euro.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/bottle-can-euro.fcstd)
 
  Piezas Mecano. Anillo. Castillo. Pacman
 
