@@ -84,9 +84,9 @@ En la carpeta de [Objetos genéricos](https://github.com/FreeCAD/FreeCAD-library
 
 Estos objetos están a escala real, y nos servirán como referencia, para saber de un golpe de vista las dimensiones aproximadas de nuestros diseños
 
-## Geometría Descriptiva
+## Geometría Constructiva
 
-Hay varias técnicas de modelado en 3D. Una muy sencilla es la **Geometría descriptiva**. Los **objetos primitivos**, como cubos, esferas, cilindros, etc se **combinan** entre sí aplicando las **operaciones booleanas**: uniones, diferencias e intersecciones. Primero se colocan los objetos primitivos (traslaciones, rotaciones) y luego se aplican estas operaciones
+Hay varias técnicas de modelado en 3D. Una muy sencilla es la **Geometría constructiva**. Los **objetos primitivos**, como cubos, esferas, cilindros, etc se **combinan** entre sí aplicando las **operaciones booleanas**: uniones, diferencias e intersecciones. Primero se colocan los objetos primitivos (traslaciones, rotaciones) y luego se aplican estas operaciones
 
 ### Traslaciones
 
