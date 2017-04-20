@@ -103,6 +103,7 @@ En realidad, para colocar los objetos se usan las herramientas disponibles en el
 
 Sin embargo, para aprender a modelar con la técnica de geometría descriptiva empezaremos haciendo **traslaciones simples**
 
+### Objeto primitivo "Hola mundo": un cubo
 
 TODO
  Piezas Mecano. Anillo. Castillo. Pacman
