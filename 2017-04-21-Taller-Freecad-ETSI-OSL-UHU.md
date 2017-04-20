@@ -194,9 +194,26 @@ El laminador genera el fichero .gcode, que es el que entiende la impresora 3D. E
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-10-mecano-impreso.jpg)
 
+### Ejercicio: Portapendrives
 
 TODO
- Anillo. Castillo. Pacman
+
+
+### Ejemplo: Castillo
+
+TODO
+
+### Ejemplo: Anillo osito
+
+TODO
+
+### Ejemplo Anillo de diablillo
+
+TODO
+
+### Ejercicio: Pieza retro: marcianito del space invaders
+
+TODO
 
 
 ## Diseño con croquis
