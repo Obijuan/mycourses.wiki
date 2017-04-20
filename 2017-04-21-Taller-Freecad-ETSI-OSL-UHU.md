@@ -68,7 +68,7 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 
 En este ejemplo vemos una **cúpula geodésica**, formada por varillas de madera y piezas impresas, de 4m de diámetro y 2m de alto
 
-FOTO
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-04-domo.png)
 
 * Abrir el fichero: [02-domo-3D.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/02-domo-3D.fcstd)
 
