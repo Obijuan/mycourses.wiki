@@ -120,6 +120,14 @@ Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque te
 
 ### Objeto primitivo: cilindro
 
+* Colocamos un cilindro
+* Lo seleccionamos y lo visualizamos para que ocupe toda la pantalla (u ocultamos los objetos de referencia)
+* Vemos sus propiedades
+* Cambiamos el radio a 1.6mm
+* Ejemplo: Lo situamos en el centro de la caja, en la posicion x=5, y=5, z=0
+
+Foto
+
 TODO
  Piezas Mecano. Anillo. Castillo. Pacman
 
