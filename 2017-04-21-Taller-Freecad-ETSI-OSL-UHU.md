@@ -92,6 +92,8 @@ Hay varias técnicas de modelado en 3D. Una muy sencilla es la **Geometría cons
 
 * Abrimos el fichero con los objetos de referencia: [bottle-can-euro.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/bottle-can-euro.fcstd)
 
+* Seleccionamos el **Escenario de trabajo Parts**
+
 * **Ejemplo 1**: Mover la moneda de Euro
 * **Ejercicio 1**: Colocar los objetos de referencia como se muestra en esta imagen:
 
