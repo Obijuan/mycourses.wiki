@@ -215,14 +215,41 @@ TODO
 
 TODO
 
+## Diseño mediante croquis
 
-## Diseño con croquis
+Mediante esta técnica hacemos **dibujos en 2D**, que bien **extruimos** para sacar hacia fuera, o bien realizamos **vaciados** de la pieza
 
-Gancho. Soporte movil
+### Diseños libres, sin aplicar restricciones
+
+#### Explorando los croquis
+
+TODO
+
+### Ejercicio: Carita
+
+TODO
+
+### Diseños con restricciones
+
+### Ejemplo: Llavero
+
+TODO
+
+### Ejemplo: Soporte para el móvil
+
+TODO
+
+### Ejemplo: Ficha
+
+TODO
 
 ## Piezas paramétricas
 
-## Python
+## Para saber más
+
+### Scripts con Python
+
+### Módulo Draft
 
 # Autor
 
