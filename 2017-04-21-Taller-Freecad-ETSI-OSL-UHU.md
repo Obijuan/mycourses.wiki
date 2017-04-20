@@ -80,7 +80,7 @@ En la carpeta de [Objetos genéricos](https://github.com/FreeCAD/FreeCAD-library
 
 * Abrir el fichero [bottle-can-euro.fcstd](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/01-intro/bottle-can-euro.fcstd), que contiene una copia simple de la **botella**, **lata** y **moneda de 1€**
 
-![]()
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-03-Bottle-can-euro.png)
 
 ## Geometría Descriptiva
 
