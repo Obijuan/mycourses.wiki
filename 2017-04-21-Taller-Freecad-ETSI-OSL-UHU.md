@@ -132,13 +132,14 @@ Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque te
 
 Realizaremos un **taladro** en la caja. Usaremos el cilindro como **broca de la taladradora** y la **operación de diferencia** para restárselo a la caja
 
-* Desplazamos el cilindro en el eje z para que atraviese la caja por completo
+* **Desplazamos** el cilindro en el **eje z** para que **atraviese** la caja por completo
 
-FOTO
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-04-taladro-1.png)
 
 * Relizamos la diferencia
 
-FOTO
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-05-taladro-2.png)
+
 
 TODO
  Piezas Mecano. Anillo. Castillo. Pacman
