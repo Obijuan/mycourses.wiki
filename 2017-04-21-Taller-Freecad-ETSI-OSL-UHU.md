@@ -162,10 +162,12 @@ La operación de unión se puede usar también con **objetos que no se tocan**. 
 
 Diseñar una pieza de mecano con 4 taladros
 
-FOTO
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-07-pieza-mecano.png)
+
+
 
 TODO
- Piezas Mecano. Anillo. Castillo. Pacman
+ Anillo. Castillo. Pacman
 
 
 ## Diseño con croquis
