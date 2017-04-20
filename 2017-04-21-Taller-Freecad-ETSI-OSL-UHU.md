@@ -73,6 +73,10 @@ FOTO
 
 ### Piezas de referencia
 
+Hay una **biblioteca de objetos de FreeCAD**, donde la comunidad va subiendo sus modelos: [FreeCAD Library](https://github.com/FreeCAD/FreeCAD-library)
+
+En la carpeta de [Objetos genéricos](https://github.com/FreeCAD/FreeCAD-library/tree/master/Generic%20objects) hay objetos familiares, como una moneda de un euro, una botella, una lata de coca-cola...
+
 * Biblioteca Freecad
 2) Biblioteca freecad: botella y euro
 
