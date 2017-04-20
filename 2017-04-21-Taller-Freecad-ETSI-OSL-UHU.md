@@ -114,6 +114,12 @@ Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque te
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/02-geometria-constructiva/gc-02-cubo.png)
 
+* Ver las propiedades del Cubo
+* Cambiar sus dimensiones
+* Ejemplo: Dejar las dimensiones 10x10x3mm
+
+### Objeto primitivo: cilindro
+
 TODO
  Piezas Mecano. Anillo. Castillo. Pacman
 
