@@ -207,8 +207,9 @@ El laminador genera el fichero .gcode, que es el que entiende la impresora 3D. E
 
 ### Ejercicio: Portapendrives
 
-TODO
+Vamos a seguir practicando. Con lo que ya sabemos, vamos a hacer este porta-pendrives
 
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-10-porta-pendrives.png)
 
 ### Ejemplo: Castillo
 
