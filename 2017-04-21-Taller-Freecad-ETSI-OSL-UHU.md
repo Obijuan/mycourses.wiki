@@ -84,6 +84,10 @@ En la carpeta de [Objetos genéricos](https://github.com/FreeCAD/FreeCAD-library
 
 ## Geometría Descriptiva
 
+Hay varias técnicas de modelado en 3D. Una muy sencilla es la **Geometría descriptiva**. Los **objetos primitivos**, como cubos, esferas, cilindros, etc se **combinan** entre sí aplicando las **operaciones booleanas**: uniones, diferencias e intersecciones. Primero se colocan los objetos primitivos (traslaciones, rotaciones) y luego se aplican estas operaciones
+
+### Traslaciones
+
 TODO
 
  Piezas Mecano. Anillo. Castillo. Pacman
