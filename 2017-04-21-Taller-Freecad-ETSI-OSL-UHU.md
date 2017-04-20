@@ -23,9 +23,15 @@ Las fuentes de FreeCAD están en el repositorio en Github. Echemos un vistazo, a
 
 ### Tutoriales FreeCAD
 
-TODO 
+Puedes aprender sobre FreeCAD con estos **Videotutoriales**:
+
+* **FreeCAD. Temporada I** ([Wiki](http://www.iearobotics.com/wiki/index.php?title=Dise%C3%B1o_de_piezas_con_Freecad)) ([Vídeos](https://www.youtube.com/watch?v=2_DbFzFV9D4&list=PLmnz0JqIMEzWQV-3ce9tVB_LFH9a91YHf))
+
+* **FreeCAD. Temporada II** ([Wiki](http://www.iearobotics.com/wiki/index.php?title=Tutorial_Freecad._Temporada_2)) ([Vídeos](https://www.youtube.com/playlist?list=PLmnz0JqIMEzUqEM-nxqhZoDaqszVXijOb))
 
 ### Navegación básica
+
+¡Empezamos con FreeCAD! Vamos a navegar por algunos **proyectos ya hechos**, para familiarizarnos con la interfaz gráfica y la navegación en 3D
 
 #### Ejemplo 1: Prusa i3
 
@@ -60,7 +66,16 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 
 #### Ejemplo 2: Cúpula geodésica (domo)
 
-TODO
+En este ejemplo vemos una **cúpula geodésica**, formada por varillas de madera y piezas impresas, de 4m de diámetro y 2m de alto
+
+FOTO
+
+* Abrir el fichero: []()
+
+#### Notas
+* Ver las diferentes carpetas del domo
+* Ver las piezas impresas de cerca
+* Ver la lista de materiales
 
 #### Ejercicio: Configurar la pantalla de FreeCAD para mostrar 3 vistas: plata (superior), alzado (frontal) y axonométrica
 
