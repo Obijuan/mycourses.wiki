@@ -172,7 +172,24 @@ Diseñar una pieza de mecano con 5 taladros. Usar **copy&paste** para duplicar l
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-08-cilindros-clones.png)
 
-Con esto se podría rehacer la pieza de mecano de manera que al cambiar los parámtros del taladro máster, se cambien todos los demás
+Con esto se podría rehacer la pieza de mecano de manera que al cambiar los parámetros del taladro máster, se cambien todos los demás
+
+### Imprimiendo la pieza de mecano
+
+Para imprimir la pieza de mecano en una **impresora 3D**, hay que seguir **los siguientes pasos**:
+
+* **Paso 1: Exportar el objeto a formato STL**
+
+Seleccionar el objeto a imprimir y darle a la opción Archivo/Exportar. Sleccionar el formato STL mesh
+
+* **Paso 2: Abrir el fichero STL en con el laminador**
+
+Se puede usar cualquier laminador, por ejemplo Cura
+
+* **Paso 3: Imprimir**
+
+El laminador genera el fichero .gcode, que es el que entiende la impresora 3D
+
 
 TODO
  Anillo. Castillo. Pacman
