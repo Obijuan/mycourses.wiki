@@ -54,6 +54,7 @@ El fichero pesa bastante, por lo que FreeCAD **tardará unos minutos en abrirlo*
 * Desacoplar panel
 * Ocultar/ver piezas (espacio)
 * Arbol de piezas
+* Vistas: Congelacion y almacenamiento
 
 #### Ejemplo 2: Cúpula geodésica (domo)
 
@@ -75,7 +76,11 @@ FOTO
 
 Hay una **biblioteca de objetos de FreeCAD**, donde la comunidad va subiendo sus modelos: [FreeCAD Library](https://github.com/FreeCAD/FreeCAD-library)
 
-En la carpeta de [Objetos genéricos](https://github.com/FreeCAD/FreeCAD-library/tree/master/Generic%20objects) hay objetos familiares, como una moneda de un euro, una botella, una lata de coca-cola...
+En la carpeta de [Objetos genéricos](https://github.com/FreeCAD/FreeCAD-library/tree/master/Generic%20objects) hay objetos familiares, como una moneda de un euro, una botella, una lata de coca-cola... Vamos a trabajar con ellos
+
+* Abrir el fichero [](), que contiene una copia simple de la botella, lata y moneda de 1€
+
+TODO
 
 ## Geometría Descriptiva
 
