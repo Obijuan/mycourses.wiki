@@ -97,7 +97,7 @@ Hay varias técnicas de modelado en 3D. Una muy sencilla es la **Geometría cons
 * **Ejemplo 1**: Mover la moneda de Euro
 * **Ejercicio 1**: Colocar los objetos de referencia como se muestra en esta imagen:
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/02-geometria-constructiva/gc-tras-01.png)
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-tras-01.png)
 
 #### Nota Avanzada
 
@@ -112,7 +112,7 @@ Sin embargo, para aprender a modelar con la técnica de geometría descriptiva e
 
 Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque tenemos los otros objetos de referencia para comparar
 
-![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/02-geometria-constructiva/gc-02-cubo.png)
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-02-cubo.png)
 
 * Ver las propiedades del Cubo
 * Cambiar sus dimensiones
@@ -126,7 +126,7 @@ Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque te
 * Cambiamos el radio a 1.6mm
 * Ejemplo: Lo situamos en el centro de la caja, en la posicion x=5, y=5, z=0
 
-Foto
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-03-cilindro.png)
 
 TODO
  Piezas Mecano. Anillo. Castillo. Pacman
