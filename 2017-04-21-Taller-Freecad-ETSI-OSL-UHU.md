@@ -160,11 +160,15 @@ La operación de unión se puede usar también con **objetos que no se tocan**. 
 
 ### Ejercicio: Pieza de mecano
 
-Diseñar una pieza de mecano con 4 taladros
+Diseñar una pieza de mecano con 5 taladros. Usar **copy&paste** para duplicar los cilindros de los taladros
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-07-pieza-mecano.png)
 
+### Clonando objetos
 
+* En la pieza de mecano, todos los taladros son iguales. ¿Qué ocurre si queremos aumentar el tamaño de los taladros? Tal y como la hemos diseñado, habría que ir uno a uno cambiándolo manualmente
+
+* La solución es usar la **operación de clonar**: Uno de los cilindros será el "máster" y los otros los clones. Al cambiar un parámetro en el master, automáticamente se cambiará en los clones
 
 TODO
  Anillo. Castillo. Pacman
