@@ -146,6 +146,8 @@ Esto nos permite poder **modificar la pieza sin tener que volver a hacer la oper
 
 Al ir creando el **árbol de operaciones**, es imporante **nombrar** los diferentes objetos (documentar) para poder encontrarlos más fácilmente cuando el diseño crezca
 
+Para **eliminar el corte**, simplemente borramos el nuevo objeto creado. Los objetos originales no se borrarán
+
 ### Operación de Unión
 
 TODO
