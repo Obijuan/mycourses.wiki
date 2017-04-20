@@ -128,6 +128,18 @@ Vemos que el cubo que sale por defecto es **muy pequeño**. Lo sabemos porque te
 
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-03-cilindro.png)
 
+### Operanción de Diferencia
+
+Realizaremos un **taladro** en la caja. Usaremos el cilindro como **broca de la taladradora** y la **operación de diferencia** para restárselo a la caja
+
+* Desplazamos el cilindro en el eje z para que atraviese la caja por completo
+
+FOTO
+
+* Relizamos la diferencia
+
+FOTO
+
 TODO
  Piezas Mecano. Anillo. Castillo. Pacman
 
