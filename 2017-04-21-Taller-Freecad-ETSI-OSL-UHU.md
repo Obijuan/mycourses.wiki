@@ -81,15 +81,7 @@ En este ejemplo vemos una **cúpula geodésica**, formada por varillas de madera
 
 #### Ejercicio: Configurar la pantalla de FreeCAD para mostrar 3 vistas: plata (superior), alzado (frontal) y axonométrica
 
-FOTO
-
-#### Otros escenarios para practicar
-
-* Icezum Alhambra
-* Icosaedro gigante
-* Pinza robótica
-* Zowi
-* Renacuajo
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/Freecad-Intro-05-domo-vistas.png)
 
 ### Piezas de referencia
 
