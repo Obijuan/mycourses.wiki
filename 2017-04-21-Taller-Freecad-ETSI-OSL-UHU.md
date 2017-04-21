@@ -312,6 +312,8 @@ for i in range(7):
 doc.recompute()
 ```
 
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/python-1.png)
+
 ### Módulo Draft
 
 # Autor
