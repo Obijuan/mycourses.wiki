@@ -213,15 +213,15 @@ Vamos a seguir practicando. Con lo que ya sabemos, vamos a hacer este porta-pend
 
 ### Ejemplo: Castillo
 
-TODO
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-11-castillo.png)
 
 ### Ejemplo: Anillo osito
 
-TODO
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-12-anillo-osito.png)
 
 ### Ejemplo Anillo de diablillo
 
-TODO
+![https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-13-anillo-diablillo.png]
 
 ### Ejercicio: Pieza retro: marcianito del space invaders
 
