@@ -316,6 +316,8 @@ doc.recompute()
 
 ### Módulo Draft
 
+Este módulo tiene herramientas para mover los objetos 3D con más precisión, permitiéndonos seleccionar puntos medios, extremos, centro de circunferencias, etc
+
 # Autor
 
 [Juan González Gómez](https://github.com/Obijuan) (Obijuan)
