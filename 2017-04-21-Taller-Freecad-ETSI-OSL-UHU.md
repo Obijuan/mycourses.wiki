@@ -279,7 +279,38 @@ FreeCAD es una aplicación de **diseño 3D paramétrico**. Es posible definir un
 
 ## Para saber más
 
+Lo que hemos visto aquí es sólo una pequeñísima parte. FreeCAD tiene muchas cosas más
+
 ### Scripts con Python
+
+FreeCAD tiene una **API en python** para poder realizar todo lo que se hace gráficamente desde un programa en python. Esto le da una potencia enorme
+
+Probaremos un ejemplo muy sencillo, que coloca varios cubos
+
+* Abri el fichero ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/05-saber-mas/cubos.py) desde FreeCAD
+
+El script python es:
+
+```python
+import FreeCAD
+
+print("Probando scripts en Freecad!!!")
+
+# Obtener el documento activo
+doc = App.ActiveDocument
+
+# Anadir varios cubos
+for i in range(7):
+
+    # -- Anadir Cubo i
+    doc.addObject("Part::Box", "Box{}".format(i))
+
+    # -- Cambiar su posicion
+    o = FreeCAD.ActiveDocument.getObject("Box{}".format(i))
+    o.Placement.Base.x = i*10
+
+doc.recompute()
+```
 
 ### Módulo Draft
 
