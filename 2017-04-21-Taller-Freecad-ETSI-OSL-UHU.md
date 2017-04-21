@@ -221,11 +221,11 @@ Vamos a seguir practicando. Con lo que ya sabemos, vamos a hacer este porta-pend
 
 ### Ejemplo Anillo de diablillo
 
-![https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-13-anillo-diablillo.png]
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-13-anillo-diablillo.png)
 
 ### Ejercicio: Pieza retro: marcianito del space invaders
 
-TODO
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-14-invaders.png)
 
 ## Diseño mediante croquis
 
@@ -233,31 +233,49 @@ Mediante esta técnica hacemos **dibujos en 2D**, que bien **extruimos** para sa
 
 ### Diseños libres, sin aplicar restricciones
 
+Empezaremos haciendo croquis sin poner medidas ni aplicar restricciones, sólo nos interesa la forma y saber cómo funciona esta técnica
+
 #### Explorando los croquis
 
-TODO
+Ejemplo del tipo de piezas que se pueden hacer:
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/croquis-1-libre.png)
 
 ### Ejercicio: Carita
 
-TODO
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/croquis-2-libre-cara.png)
 
 ### Diseños con restricciones
 
+Ahora, haremos croquis que están perfectamente definidos, sin ningún grado de libertad
+
 ### Ejemplo: Llavero
 
-TODO
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/croquis-3-llavero.png)
 
 ### Ejemplo: Soporte para el móvil
 
-TODO
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/croquis-4-porta-movil-1.png)
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/croquis-5-porta-movil-2.png)
 
 ### Ejemplo: Ficha
 
-TODO
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/croquis-6-ficha-1.png)
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/croquis-7-ficha-2.png)
 
 ## Piezas paramétricas
 
-TODO
+FreeCAD es una aplicación de **diseño 3D paramétrico**. Es posible definir unos **parámetros** en la **hoja de cálculo**, y al cambiar sus valores que se nos modifique el diseño 3D
+
+### Ejemplo: Anillo paramétrico
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/param-1-anillo.png)
+
+### Ejemplo: Porta-móviles paramétrico
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/param-2-porta-movil.png)
 
 ## Para saber más
 
