@@ -14,7 +14,7 @@
 
 * [Album de fotos en Google](https://goo.gl/photos/stFu1Jggdgj7GatbA)
 
-|     |      |
+| ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/taller-foto-01.jpg)    |  ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/taller-foto-02.jpg)    |
 |-----|------|
 |     |      |
 
