@@ -10,6 +10,18 @@
 * **Duración**: 4 horas
 * **Fecha**:  21 de Abril de 2017
 
+## Fotos
+
+* [Album de fotos en Google](https://goo.gl/photos/stFu1Jggdgj7GatbA)
+
+|     |      |
+|-----|------|
+|     |      |
+
+## Agradecimientos
+* A **Raul Jiménez**, profesor en la ETSI UHU, por la gestión del curso y su ayuda ¡Muchas gracias! 
+* A **Almudena García**, de la OSL-UHU, por invitarme a dar el curso. ¡Muchas gracias!
+
 # Taller de Introducción a FreeCAD
 
 ## Contenido
