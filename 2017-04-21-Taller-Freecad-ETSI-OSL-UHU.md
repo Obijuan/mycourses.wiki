@@ -1,5 +1,9 @@
 ![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/portada.jpeg)
 
+# FICHA
+
+TODO
+
 # Taller de Introducción a FreeCAD
 
 ## Contenido
