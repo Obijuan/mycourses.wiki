@@ -10,6 +10,10 @@
 4. Piezas parametricas
 5. Para saber más
 
+## ANTES DE EMPEZAR: Intalación de los ejemplos
+
+Antes de comenzar el taller, bajar y descomprimir el siguiente archivo: [2017-04-21-UHU-Huelva-FreeCAD.zip](https://github.com/Obijuan/mycourses/releases/download/v1.0/2017-04-21-UHU-Huelva-FreeCAD.zip)
+
 ## Introducción
 
 * [FreeCAD](https://www.freecadweb.org) es un programa de diseño 3D **Libre** y multiplataforma
