@@ -3,9 +3,9 @@
 # FICHA
 
 * **Título**: Taller de Introducción a FreeCAD
-* **Repositorio**: []()
-* **Lugar**: [](), 
-* **Organización**: Oficina de Software Libre de la Universidad de Huelva
+* **Repositorio**: [2017-04-21-UHU-Huelva-FreeCAD](https://github.com/Obijuan/mycourses/tree/master/2017-04-21-UHU-Huelva-FreeCAD)
+* **Lugar**: [Escuela Técnica Superior de Ingeniería](http://www.uhu.es/etsi/) de la Universidad de Huelva (UHU)
+* **Organización**: Oficina de Software Libre de la Universidad de Huelva, @OSL_UHU
 * **Ponente**: [Juan González Gómez](https://github.com/Obijuan)
 * **Duración**: 4 horas
 * **Fecha**:  21 de Abril de 2017
