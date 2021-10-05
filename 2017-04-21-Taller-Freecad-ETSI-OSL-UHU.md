@@ -195,7 +195,11 @@ Cada vez que se hace una operación, queremos que automáticamente **se refine e
 
 La operación de unión se puede usar también con **objetos que no se tocan**. Esto nos resultará muy útil para agrupar objetos, y poder restarlos todos de una vez
 
-* Ejercicio: Pieza de mecano!
+### Ejercicio: Pieza de mecano
+
+Diseñar una pieza de mecano con 5 taladros. Usar **copy&paste** para duplicar los cilindros de los taladros
+
+![](https://github.com/Obijuan/mycourses/raw/master/2017-04-21-UHU-Huelva-FreeCAD/wiki/gc-07-pieza-mecano.png)
 
 ### Clonando objetos
 
