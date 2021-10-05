@@ -195,17 +195,7 @@ Cada vez que se hace una operación, queremos que automáticamente **se refine e
 
 La operación de unión se puede usar también con **objetos que no se tocan**. Esto nos resultará muy útil para agrupar objetos, y poder restarlos todos de una vez
 
-### Ejemplo: Pieza plana con dos taladros
-
-* Situar un cube
-* Cambiar sus dimensiones para alargarlo y aplanarlo
-* Situar un cilindro
-* Copy & paste del cilindro
-* Situar segundo cilindro
-* Agrupar cilindros
-* Taladrar restando!!
-
-Dibujo!
+* Ejercicio: Pieza de mecano!
 
 ### Clonando objetos
 
